@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="uz">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Ism Familiya — Portfolio</title>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="container header-inner">
+				<div class="brand">
+					<h1>davronbekov kamron</h1>
+					<p class="role">HTML • CSS • JavaScript • ct.js • Git/GitHub</p>
+				</div>
+				<nav class="site-nav" aria-label="Asosiy menyu">
+					<a href="#haqida">Haqida</a>
+					<a href="#loyihalar">Loyihalar</a>
+					<a href="#kontakt">Kontakt</a>
+				</nav>
+			</div>
+		</header>
+
+		<main class="container main">
+			<section id="haqida" class="card">
+				<h2>Haqida</h2>
+				<p>Salom! Men kamron — veb-ishlanmalar hamda interaktiv o'yinlar yaratishga qiziqaman. Hozir HTML, CSS, JavaScript, hamda ct.js bilan tajriba o'tmoqdaman. Git va GitHub orqali loyihalarni boshqarishni o'rganayapman.</p>
+			</section>
+
+			<section id="loyihalar" class="card">
+				<h2>Loyihalar</h2>
+				<div class="projects">
+					<article class="project">
+						<h3>Portfolio sahifasi</h3>
+						<p>Soddalashtirilgan portfolio — HTML va CSS yordamida ishlangan responsive sahifa.</p>
+						<p class="tags">#HTML #CSS #Responsive</p>
+					</article>
+
+					<article class="project">
+						<h3>ct.js mini-o'yin</h3>
+						<p>ct.js bilan yaratilgan kichik o'yin (o'yin mexanikasi, sprite va sahna).</p>
+						<p class="tags">#ctjs #JavaScript #GameDev</p>
+					</article>
+
+					<article class="project">
+						<h3>GitHub demo</h3>
+						<p>Git va GitHub orqali kodni boshqarish va versiyalash bo'yicha amaliy ish.</p>
+						<p class="tags">#Git #GitHub</p>
+					</article>
+				</div>
+			</section>
+
+			<section id="kontakt" class="card">
+				<h2>Kontakt</h2>
+				<p>Agar muloqot qilishni istasangiz, quyidagi tugmani bosing yoki GitHub orqali bog'laning.</p>
+				<div class="contact-actions">
+					<button id="msgBtn" class="btn">Xabar yuborish</button>
+					<a class="btn btn-outline" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub profil</a>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container footer-inner">
+				<p>© kamron davronbekov <span id="year"></span></p>
+				<p class="small">Portfolio: HTML, CSS, JavaScript, ct.js va Git/GitHub uchun o'quvchi namunasi</p>
+			</div>
+		</footer>
+
+		<script>
+			// Footerda joriy yilni avtomatik ko'rsatish
+			document.getElementById('year').textContent = new Date().getFullYear();
+
+			// Kichik interaktivlik: tugmani bosganda alert chiqadi
+			document.getElementById('msgBtn').addEventListener('click', function() {
+				alert("Rahmat! Sizning xabaringiz qabul qilindi.\nTez orada bog'lanaman.");
+			});
+		</script>
+	</body>
+</html>
